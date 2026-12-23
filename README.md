@@ -65,6 +65,3 @@ flutter run --release
 flutter analyze
 flutter test
 
-## Security
-
-Do not share `android/key.properties` or the `.jks` keystore, and do not upload them to GitHub.
